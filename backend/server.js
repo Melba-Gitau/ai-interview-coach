@@ -38,7 +38,7 @@ async function callAI(prompt, type = "question") {
     try {
       const completion = await groq.chat.completions.create({
         messages: [{ role: "user", content: prompt }],
-        model: "llama-3.3-70b-versatile",     // Excellent balance
+        model: "openai/gpt-oss-120b",    
         temperature: type === "feedback" ? 0.6 : 0.8,
         max_tokens: type === "feedback" ? 800 : 600,
       });
