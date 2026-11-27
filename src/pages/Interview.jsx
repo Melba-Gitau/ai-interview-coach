@@ -14,7 +14,7 @@ export default function Interview() {
   const [questionError, setQuestionError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const apiURL = "https://ai-interview-coach-two-tau.vercel.app";
+  const api_URL = "https://ai-interview-coach-two-tau.vercel.app";
 
   const feedbackCriteria = {
     technical: ["Clarity", "Structure", "Technical reasoning", "Communication"],
@@ -33,7 +33,7 @@ export default function Interview() {
     setQuestion("");
     try {
       const res = await fetch(
-        `${apiURL}/api/question`,
+        `${api_URL}/api/question`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -76,7 +76,7 @@ export default function Interview() {
     setLoading(true);
     try {
       const res = await fetch(
-      `${apiURL}/api/feedback`,
+      `${api_URL}/api/feedback`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
